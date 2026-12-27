@@ -1,0 +1,89 @@
+{
+  "updated_at": "12/26 06:00",
+  "items": [
+    {
+      "name": "코스피",
+      "price": "5,246.43",
+      "chg": "+0.44%",
+      "weekly": "숏",
+      "weekly_score": "0/4",
+      "weekly_strength": "숏4",
+      "daily": "중립",
+      "daily_score": "2/4",
+      "daily_strength": "중립",
+      "m15": "숏",
+      "m15_score": "1/4",
+      "m15_strength": "숏3"
+    },
+    {
+      "name": "S&P500",
+      "price": "7,430.93",
+      "chg": "+0.71%",
+      "weekly": "숏",
+      "weekly_score": "1/4",
+      "weekly_strength": "숏3",
+      "daily": "롱",
+      "daily_score": "3/4",
+      "daily_strength": "롱3",
+      "m15": "롱",
+      "m15_score": "3/4",
+      "m15_strength": "롱3"
+    },
+    {
+      "name": "나스닥100",
+      "price": "28,003.51",
+      "chg": "+0.50%",
+      "weekly": "숏",
+      "weekly_score": "1/4",
+      "weekly_strength": "숏3",
+      "daily": "롱",
+      "daily_score": "3/4",
+      "daily_strength": "롱3",
+      "m15": "중립",
+      "m15_score": "2/4",
+      "m15_strength": "중립"
+    },
+    {
+      "name": "다우",
+      "price": "50,539.15",
+      "chg": "+0.86%",
+      "weekly": "숏",
+      "weekly_score": "1/4",
+      "weekly_strength": "숏3",
+      "daily": "중립",
+      "daily_score": "2/4",
+      "daily_strength": "중립",
+      "m15": "롱",
+      "m15_score": "3/4",
+      "m15_strength": "롱3"
+    },
+    {
+      "name": "코스닥",
+      "price": "737.23",
+      "chg": "-0.45%",
+      "weekly": "숏",
+      "weekly_score": "1/4",
+      "weekly_strength": "숏3",
+      "daily": "롱",
+      "daily_score": "3/4",
+      "daily_strength": "롱3",
+      "m15": "중립",
+      "m15_score": "2/4",
+      "m15_strength": "중립"
+    },
+    {
+      "name": "코스피200",
+      "price": "803.61",
+      "chg": "+0.63%",
+      "weekly": "숏",
+      "weekly_score": "0/4",
+      "weekly_strength": "숏4",
+      "daily": "중립",
+      "daily_score": "2/4",
+      "daily_strength": "중립",
+      "m15": "중립",
+      "m15_score": "2/4",
+      "m15_strength": "중립"
+    }
+  ]
+}
