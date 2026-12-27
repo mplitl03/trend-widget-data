@@ -3,7 +3,7 @@
 // icon-color: cyan; icon-glyph: chart-line;
 
 const JSON_URL = "https://raw.githubusercontent.com/mplitl03/trend-widget-data/main/trend_widget.json";
-const APP_URL = "https://mplitl03-stock-card-app-app-9xgj9l.streamlit.app";
+const APP_URL = "https://mplitl03-stock-card-app-app-9xgl9j.streamlit.app";
 
 // ── 팔레트 · 애플·토스 다크 ────────────────────────────────────────────────
 const C = {
